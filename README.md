@@ -11,7 +11,8 @@
 **Equipe:** Izabely Kamila Martins Barbosa, Lucas da Silva Gonçalves, Willian dos Santos Lira e Walyson dos Santos
 Medeiros.
 
-**Versão 5.0 (Atividade 5):** MVP final, testes e defesa técnica. O documento consolidado, em PDF, é entregue à parte.
+**Entrega da Atividade 5:** tag `v5.1` (commit `24a2252`): MVP final, testes e defesa técnica. O documento
+consolidado (versão 5.0 do documento), em PDF, é entregue à parte. As tags `v5.0` e `v5.0.1` ficam como histórico.
 
 ## O que o app faz
 
@@ -129,13 +130,13 @@ o registro ficar na fila, e "reiniciar dados".
 ```powershell
 dart format --set-exit-if-changed lib test integration_test
 flutter analyze
-flutter test                                              # 733 testes (unidade, widget, acessibilidade, capturas)
+flutter test                                              # 959 testes (unidade, widget, acessibilidade, capturas)
 flutter test integration_test/jornada_principal_test.dart # precisa de emulador ou aparelho
 ```
 
 - Os casos de teste funcionais da Atividade 5, rodados no emulador com o Firebase real, estão em
   [`docs/casos-de-teste-a5.md`](docs/casos-de-teste-a5.md). As evidências estão em
-  [`docs/evidencias-a5/`](docs/evidencias-a5/).
+  [`docs/evidencias-a5-final/`](docs/evidencias-a5-final/) (a pasta `docs/evidencias-a5/` guarda a rodada anterior).
 - As decisões (D1–D37), as limitações e o histórico das fases estão em [`docs/estado.md`](docs/estado.md).
 - Os contratos internos estão em [`docs/contratos.md`](docs/contratos.md), e as capturas das telas em
   [`docs/capturas/`](docs/capturas/).

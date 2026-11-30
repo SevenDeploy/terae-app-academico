@@ -3,6 +3,30 @@
 Projeto acadêmico (Dispositivos Móveis, UNEMAT 2026). Não é o app do Terae produção: o produto é um SaaS web, e o
 canal do paciente no produto é um PWA na Play Store.
 
+## Encerramento da entrega da Atividade 5 (30/11/2026)
+
+**Retome por aqui.** O que foi entregue e onde está:
+
+| O quê | Onde |
+|---|---|
+| Código | `github.com/SevenDeploy/terae-app-academico` (público). Entrega = tag `v5.1` (`24a2252`); `v5.0` e `v5.0.1` são histórico. A `main` está à frente da `v5.1` só em `docs/demo-integracao.md` e em scripts de `ferramentas/terae-local/` (nenhuma mudança em `lib/`, `test/` nem `pubspec`) |
+| Documento, deck, APK, zip | pasta do curso (`Dispositivos Moveis`): `Terae - Atividade 5 - Documento Final v5.0` (docx e PDF), `atividade5/apresentacao/`, `atividade5/demo/` (dois APKs de depuração, Firebase e Terae local) e o APK de release e o zip da `v5.1` |
+| Casos de teste | `docs/casos-de-teste-a5.md` (27 casos, Firebase e Terae local) e `docs/evidencias-a5-final/`. A pasta `docs/evidencias-a5/` guarda a rodada anterior |
+| Firebase acadêmico | regras novas publicadas e semente nova rodada em 27/11/2026 (com ok do dono). Os testes e ensaios depois disso gravaram dados: antes da apresentação, ver `docs/demo-integracao.md` |
+
+**Validado em 30/11/2026:**
+- A `main` local e a `origin/main` estão iguais (`b2ed394`), e a tag `v5.1` aponta para `24a2252`.
+- Um clone limpo do repositório público passa em `dart format` e no `flutter analyze`. Os links do README existem.
+- Nenhum valor de senha real (Firebase e personas do Terae local) aparece em todo o histórico público, e não há chave
+  privada nem token. Também não há e-mail pessoal nem caminho local nos arquivos versionados.
+- Documento (28 páginas) e deck (17 páginas) citam a `v5.1`, o `24a2252`, 959 testes e 27 casos, sem marcador pendente.
+
+**Em aberto, com a equipe:**
+- Apêndice A do documento (divisão de tarefas): em âmbar, para a equipe preencher.
+- Cota do Terae local: 10 códigos por conta em 24 h (5 por hora); cada login na apresentação gasta um.
+- Os branches locais de trabalho (`portal-paridade`, `a5-testes-final`, `to-f*`, `atividade-*`, `a5-ensaio`) já estão
+  todos dentro da `main`; podem ficar como histórico ou ser apagados.
+
 ## Paridade com o portal da família — P3, o diário (27/11/2026, branch `portal-diario`)
 
 Pedido do dono (26/11/2026): o app o mais parecido possível com o portal da família do Terae web (`apps/portal`),

@@ -33,7 +33,7 @@ O que deve estar de pé: API `:3000`, o **worker** (sem ele o código por e-mail
 **Clínica sem senha (terapeuta), `:5201`.** Em um terminal do Git Bash:
 
 ```bash
-cd /c/Users/willi/Projetos/Terae/terae && set -a && . ./.env && set +a && PORTA_WEB=5201 TERAE_DEV_SESSAO="01a219cd-71a9-7000-9a62-0890d691a86e:39c33119-c392-4ec9-b45f-adc97d924418:terapeuta:mfa" VITE_MODO=api pnpm --filter @terae/web dev
+cd <pasta do terae> && set -a && . ./.env && set +a && PORTA_WEB=5201 TERAE_DEV_SESSAO="01a219cd-71a9-7000-9a62-0890d691a86e:39c33119-c392-4ec9-b45f-adc97d924418:terapeuta:mfa" VITE_MODO=api pnpm --filter @terae/web dev
 ```
 
 Abra `http://[::1]:5201/` (o Vite escuta só em IPv6; `127.0.0.1` não responde). Caixa de entrada = o que a família
@@ -169,7 +169,7 @@ flutter test --update-goldens test/capturas
 Regras do Firestore no emulador local (projeto `demo-*`; não toca o Firebase real). Em Git Bash:
 
 ```bash
-cd /c/Users/willi/Projetos/Terae/terae_app/ferramentas/regras-firestore && export JAVA_HOME="/c/Program Files/Android/Android Studio/jbr" PATH="$JAVA_HOME/bin:$PATH" && npm install && npm run testar
+cd <pasta do terae_app>/ferramentas/regras-firestore && export JAVA_HOME="/c/Program Files/Android/Android Studio/jbr" PATH="$JAVA_HOME/bin:$PATH" && npm install && npm run testar
 ```
 
 Fumaça do diário contra a API de verdade (fora do portão; **gasta 2 códigos** da persona, um por teste; o código e a senha
